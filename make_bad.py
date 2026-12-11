@@ -1,0 +1,1 @@
+open("bad.html", "wb").write(b"<p>\xff\xfe</p>")
